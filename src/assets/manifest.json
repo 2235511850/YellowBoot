@@ -1,0 +1,3066 @@
+{
+  "version": "1.0",
+  "width": 96,
+  "height": 160,
+  "groups": [
+    "基础",
+    "移动",
+    "休息",
+    "交互",
+    "情绪",
+    "过渡"
+  ],
+  "states": {
+    "stand": "正面",
+    "left": "朝左",
+    "right": "朝右",
+    "hug": "抱膝坐",
+    "ledge": "悬空坐",
+    "sleep": "熟睡",
+    "held": "拖拽中",
+    "air": "空中"
+  },
+  "actions": {
+    "idle": {
+      "name": "站立待机",
+      "group": "基础",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/idle.png",
+      "frames": [
+        "frames/idle/00.png",
+        "frames/idle/01.png",
+        "frames/idle/02.png",
+        "frames/idle/03.png",
+        "frames/idle/04.png",
+        "frames/idle/05.png",
+        "frames/idle/06.png",
+        "frames/idle/07.png",
+        "frames/idle/08.png",
+        "frames/idle/09.png",
+        "frames/idle/10.png"
+      ],
+      "ms": [
+        500,
+        350,
+        80,
+        110,
+        80,
+        400,
+        400,
+        420,
+        480,
+        420,
+        500
+      ],
+      "total": 3740,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": [
+        0,
+        10
+      ]
+    },
+    "curious": {
+      "name": "好奇张望",
+      "group": "基础",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/curious.png",
+      "frames": [
+        "frames/curious/00.png",
+        "frames/curious/01.png",
+        "frames/curious/02.png",
+        "frames/curious/03.png",
+        "frames/curious/04.png",
+        "frames/curious/05.png",
+        "frames/curious/06.png",
+        "frames/curious/07.png",
+        "frames/curious/08.png",
+        "frames/curious/09.png"
+      ],
+      "ms": [
+        350,
+        120,
+        110,
+        480,
+        200,
+        90,
+        140,
+        530,
+        180,
+        200
+      ],
+      "total": 2400,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "wave": {
+      "name": "挥手招呼",
+      "group": "基础",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/wave.png",
+      "frames": [
+        "frames/wave/00.png",
+        "frames/wave/01.png",
+        "frames/wave/02.png",
+        "frames/wave/03.png",
+        "frames/wave/04.png",
+        "frames/wave/05.png",
+        "frames/wave/06.png",
+        "frames/wave/07.png",
+        "frames/wave/08.png",
+        "frames/wave/09.png",
+        "frames/wave/10.png"
+      ],
+      "ms": [
+        350,
+        130,
+        170,
+        160,
+        160,
+        160,
+        160,
+        180,
+        130,
+        280,
+        240
+      ],
+      "total": 2120,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "jump": {
+      "name": "开心跳跃",
+      "group": "基础",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/jump.png",
+      "frames": [
+        "frames/jump/00.png",
+        "frames/jump/01.png",
+        "frames/jump/02.png",
+        "frames/jump/03.png",
+        "frames/jump/04.png",
+        "frames/jump/05.png",
+        "frames/jump/06.png",
+        "frames/jump/07.png",
+        "frames/jump/08.png",
+        "frames/jump/09.png",
+        "frames/jump/10.png",
+        "frames/jump/11.png",
+        "frames/jump/12.png",
+        "frames/jump/13.png"
+      ],
+      "ms": [
+        380,
+        120,
+        150,
+        100,
+        70,
+        80,
+        110,
+        110,
+        90,
+        80,
+        80,
+        130,
+        160,
+        300
+      ],
+      "total": 1960,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "yawn": {
+      "name": "打哈欠",
+      "group": "基础",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/yawn.png",
+      "frames": [
+        "frames/yawn/00.png",
+        "frames/yawn/01.png",
+        "frames/yawn/02.png",
+        "frames/yawn/03.png",
+        "frames/yawn/04.png",
+        "frames/yawn/05.png",
+        "frames/yawn/06.png",
+        "frames/yawn/07.png",
+        "frames/yawn/08.png",
+        "frames/yawn/09.png",
+        "frames/yawn/10.png",
+        "frames/yawn/11.png",
+        "frames/yawn/12.png"
+      ],
+      "ms": [
+        450,
+        400,
+        270,
+        180,
+        580,
+        210,
+        230,
+        180,
+        160,
+        180,
+        250,
+        310,
+        220
+      ],
+      "total": 3620,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "idle_left": {
+      "name": "朝左待机",
+      "group": "移动",
+      "from": "left",
+      "to": "left",
+      "sheet": "sheets/idle_left.png",
+      "frames": [
+        "frames/idle_left/00.png",
+        "frames/idle_left/01.png",
+        "frames/idle_left/02.png",
+        "frames/idle_left/03.png",
+        "frames/idle_left/04.png",
+        "frames/idle_left/05.png",
+        "frames/idle_left/06.png",
+        "frames/idle_left/07.png",
+        "frames/idle_left/08.png",
+        "frames/idle_left/09.png"
+      ],
+      "ms": [
+        600,
+        400,
+        80,
+        120,
+        80,
+        400,
+        400,
+        400,
+        400,
+        960
+      ],
+      "total": 3840,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": [
+        0,
+        9
+      ]
+    },
+    "idle_right": {
+      "name": "朝右待机",
+      "group": "移动",
+      "from": "right",
+      "to": "right",
+      "sheet": "sheets/idle_right.png",
+      "frames": [
+        "frames/idle_right/00.png",
+        "frames/idle_right/01.png",
+        "frames/idle_right/02.png",
+        "frames/idle_right/03.png",
+        "frames/idle_right/04.png",
+        "frames/idle_right/05.png",
+        "frames/idle_right/06.png",
+        "frames/idle_right/07.png",
+        "frames/idle_right/08.png",
+        "frames/idle_right/09.png"
+      ],
+      "ms": [
+        600,
+        400,
+        80,
+        120,
+        80,
+        400,
+        400,
+        400,
+        400,
+        960
+      ],
+      "total": 3840,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": [
+        0,
+        9
+      ]
+    },
+    "walk_left": {
+      "name": "向左慢走",
+      "group": "移动",
+      "from": "left",
+      "to": "left",
+      "sheet": "sheets/walk_left.png",
+      "frames": [
+        "frames/walk_left/00.png",
+        "frames/walk_left/01.png",
+        "frames/walk_left/02.png",
+        "frames/walk_left/03.png",
+        "frames/walk_left/04.png",
+        "frames/walk_left/05.png",
+        "frames/walk_left/06.png",
+        "frames/walk_left/07.png",
+        "frames/walk_left/08.png",
+        "frames/walk_left/09.png",
+        "frames/walk_left/10.png",
+        "frames/walk_left/11.png"
+      ],
+      "ms": [
+        180,
+        150,
+        120,
+        120,
+        150,
+        180,
+        180,
+        150,
+        120,
+        120,
+        150,
+        180
+      ],
+      "total": 1800,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": [
+        0,
+        11
+      ],
+      "dx": [
+        -4,
+        -3,
+        -3,
+        -3,
+        -3,
+        -4,
+        -4,
+        -3,
+        -3,
+        -3,
+        -3,
+        -4
+      ]
+    },
+    "walk_right": {
+      "name": "向右慢走",
+      "group": "移动",
+      "from": "right",
+      "to": "right",
+      "sheet": "sheets/walk_right.png",
+      "frames": [
+        "frames/walk_right/00.png",
+        "frames/walk_right/01.png",
+        "frames/walk_right/02.png",
+        "frames/walk_right/03.png",
+        "frames/walk_right/04.png",
+        "frames/walk_right/05.png",
+        "frames/walk_right/06.png",
+        "frames/walk_right/07.png",
+        "frames/walk_right/08.png",
+        "frames/walk_right/09.png",
+        "frames/walk_right/10.png",
+        "frames/walk_right/11.png"
+      ],
+      "ms": [
+        180,
+        150,
+        120,
+        120,
+        150,
+        180,
+        180,
+        150,
+        120,
+        120,
+        150,
+        180
+      ],
+      "total": 1800,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": [
+        0,
+        11
+      ],
+      "dx": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    "hug_idle": {
+      "name": "抱膝坐待机",
+      "group": "休息",
+      "from": "hug",
+      "to": "hug",
+      "sheet": "sheets/hug_idle.png",
+      "frames": [
+        "frames/hug_idle/00.png",
+        "frames/hug_idle/01.png",
+        "frames/hug_idle/02.png",
+        "frames/hug_idle/03.png",
+        "frames/hug_idle/04.png",
+        "frames/hug_idle/05.png",
+        "frames/hug_idle/06.png",
+        "frames/hug_idle/07.png",
+        "frames/hug_idle/08.png",
+        "frames/hug_idle/09.png",
+        "frames/hug_idle/10.png",
+        "frames/hug_idle/11.png"
+      ],
+      "ms": [
+        600,
+        440,
+        80,
+        120,
+        80,
+        520,
+        480,
+        440,
+        560,
+        440,
+        360,
+        680
+      ],
+      "total": 4800,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": [
+        0,
+        11
+      ]
+    },
+    "doze": {
+      "name": "抱膝打瞌睡",
+      "group": "休息",
+      "from": "hug",
+      "to": "hug",
+      "sheet": "sheets/doze.png",
+      "frames": [
+        "frames/doze/00.png",
+        "frames/doze/01.png",
+        "frames/doze/02.png",
+        "frames/doze/03.png",
+        "frames/doze/04.png",
+        "frames/doze/05.png",
+        "frames/doze/06.png",
+        "frames/doze/07.png",
+        "frames/doze/08.png",
+        "frames/doze/09.png",
+        "frames/doze/10.png",
+        "frames/doze/11.png",
+        "frames/doze/12.png",
+        "frames/doze/13.png"
+      ],
+      "ms": [
+        600,
+        400,
+        320,
+        240,
+        360,
+        240,
+        320,
+        320,
+        520,
+        160,
+        120,
+        160,
+        80,
+        960
+      ],
+      "total": 4800,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": [
+        0,
+        13
+      ]
+    },
+    "sleep": {
+      "name": "抱膝熟睡",
+      "group": "休息",
+      "from": "sleep",
+      "to": "sleep",
+      "sheet": "sheets/sleep.png",
+      "frames": [
+        "frames/sleep/00.png",
+        "frames/sleep/01.png",
+        "frames/sleep/02.png",
+        "frames/sleep/03.png",
+        "frames/sleep/04.png",
+        "frames/sleep/05.png",
+        "frames/sleep/06.png",
+        "frames/sleep/07.png",
+        "frames/sleep/08.png",
+        "frames/sleep/09.png"
+      ],
+      "ms": [
+        360,
+        440,
+        560,
+        520,
+        520,
+        400,
+        480,
+        560,
+        480,
+        480
+      ],
+      "total": 4800,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": [
+        0,
+        9
+      ]
+    },
+    "ledge_idle": {
+      "name": "悬空坐待机",
+      "group": "休息",
+      "from": "ledge",
+      "to": "ledge",
+      "sheet": "sheets/ledge_idle.png",
+      "frames": [
+        "frames/ledge_idle/00.png",
+        "frames/ledge_idle/01.png",
+        "frames/ledge_idle/02.png",
+        "frames/ledge_idle/03.png",
+        "frames/ledge_idle/04.png",
+        "frames/ledge_idle/05.png",
+        "frames/ledge_idle/06.png",
+        "frames/ledge_idle/07.png",
+        "frames/ledge_idle/08.png",
+        "frames/ledge_idle/09.png",
+        "frames/ledge_idle/10.png",
+        "frames/ledge_idle/11.png"
+      ],
+      "ms": [
+        600,
+        440,
+        80,
+        120,
+        80,
+        520,
+        480,
+        440,
+        560,
+        440,
+        360,
+        680
+      ],
+      "total": 4800,
+      "anchors": [
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ]
+      ],
+      "loop": [
+        0,
+        11
+      ]
+    },
+    "sway": {
+      "name": "悬空晃腿",
+      "group": "休息",
+      "from": "ledge",
+      "to": "ledge",
+      "sheet": "sheets/sway.png",
+      "frames": [
+        "frames/sway/00.png",
+        "frames/sway/01.png",
+        "frames/sway/02.png",
+        "frames/sway/03.png",
+        "frames/sway/04.png",
+        "frames/sway/05.png",
+        "frames/sway/06.png",
+        "frames/sway/07.png",
+        "frames/sway/08.png",
+        "frames/sway/09.png",
+        "frames/sway/10.png",
+        "frames/sway/11.png",
+        "frames/sway/12.png",
+        "frames/sway/13.png",
+        "frames/sway/14.png",
+        "frames/sway/15.png"
+      ],
+      "ms": [
+        140,
+        160,
+        140,
+        160,
+        140,
+        160,
+        140,
+        160,
+        140,
+        160,
+        140,
+        160,
+        140,
+        160,
+        140,
+        160
+      ],
+      "total": 2400,
+      "anchors": [
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ]
+      ],
+      "loop": [
+        0,
+        15
+      ]
+    },
+    "joy": {
+      "name": "开心晃腿",
+      "group": "休息",
+      "from": "ledge",
+      "to": "ledge",
+      "sheet": "sheets/joy.png",
+      "frames": [
+        "frames/joy/00.png",
+        "frames/joy/01.png",
+        "frames/joy/02.png",
+        "frames/joy/03.png",
+        "frames/joy/04.png",
+        "frames/joy/05.png",
+        "frames/joy/06.png",
+        "frames/joy/07.png",
+        "frames/joy/08.png",
+        "frames/joy/09.png",
+        "frames/joy/10.png",
+        "frames/joy/11.png",
+        "frames/joy/12.png",
+        "frames/joy/13.png",
+        "frames/joy/14.png",
+        "frames/joy/15.png"
+      ],
+      "ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "total": 1600,
+      "anchors": [
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ]
+      ],
+      "loop": [
+        0,
+        15
+      ]
+    },
+    "pet": {
+      "name": "摸头",
+      "group": "交互",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/pet.png",
+      "frames": [
+        "frames/pet/00.png",
+        "frames/pet/01.png",
+        "frames/pet/02.png",
+        "frames/pet/03.png",
+        "frames/pet/04.png",
+        "frames/pet/05.png",
+        "frames/pet/06.png",
+        "frames/pet/07.png",
+        "frames/pet/08.png",
+        "frames/pet/09.png"
+      ],
+      "ms": [
+        120,
+        80,
+        100,
+        160,
+        140,
+        160,
+        150,
+        140,
+        240,
+        160
+      ],
+      "total": 1450,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "poke": {
+      "name": "戳脸",
+      "group": "交互",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/poke.png",
+      "frames": [
+        "frames/poke/00.png",
+        "frames/poke/01.png",
+        "frames/poke/02.png",
+        "frames/poke/03.png",
+        "frames/poke/04.png",
+        "frames/poke/05.png",
+        "frames/poke/06.png",
+        "frames/poke/07.png",
+        "frames/poke/08.png",
+        "frames/poke/09.png"
+      ],
+      "ms": [
+        140,
+        120,
+        80,
+        120,
+        90,
+        80,
+        100,
+        300,
+        100,
+        160
+      ],
+      "total": 1290,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "drag": {
+      "name": "提起拖拽",
+      "group": "交互",
+      "from": "stand",
+      "to": "held",
+      "sheet": "sheets/drag.png",
+      "frames": [
+        "frames/drag/00.png",
+        "frames/drag/01.png",
+        "frames/drag/02.png",
+        "frames/drag/03.png",
+        "frames/drag/04.png",
+        "frames/drag/05.png",
+        "frames/drag/06.png",
+        "frames/drag/07.png",
+        "frames/drag/08.png",
+        "frames/drag/09.png"
+      ],
+      "ms": [
+        80,
+        80,
+        120,
+        120,
+        140,
+        160,
+        120,
+        140,
+        180,
+        140
+      ],
+      "total": 1280,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": [
+        2,
+        9
+      ],
+      "grip": [
+        [
+          48,
+          26
+        ],
+        [
+          48,
+          21
+        ],
+        [
+          48,
+          17
+        ],
+        [
+          48,
+          17
+        ],
+        [
+          48,
+          17
+        ],
+        [
+          48,
+          17
+        ],
+        [
+          48,
+          17
+        ],
+        [
+          48,
+          17
+        ],
+        [
+          48,
+          17
+        ],
+        [
+          48,
+          17
+        ]
+      ]
+    },
+    "fall": {
+      "name": "松手下落",
+      "group": "交互",
+      "from": "held",
+      "to": "air",
+      "sheet": "sheets/fall.png",
+      "frames": [
+        "frames/fall/00.png",
+        "frames/fall/01.png",
+        "frames/fall/02.png",
+        "frames/fall/03.png",
+        "frames/fall/04.png",
+        "frames/fall/05.png",
+        "frames/fall/06.png"
+      ],
+      "ms": [
+        60,
+        80,
+        100,
+        100,
+        100,
+        60,
+        50
+      ],
+      "total": 550,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": [
+        2,
+        4
+      ]
+    },
+    "land": {
+      "name": "落地缓冲",
+      "group": "交互",
+      "from": "air",
+      "to": "stand",
+      "sheet": "sheets/land.png",
+      "frames": [
+        "frames/land/00.png",
+        "frames/land/01.png",
+        "frames/land/02.png",
+        "frames/land/03.png",
+        "frames/land/04.png",
+        "frames/land/05.png",
+        "frames/land/06.png",
+        "frames/land/07.png"
+      ],
+      "ms": [
+        50,
+        70,
+        100,
+        110,
+        110,
+        140,
+        130,
+        180
+      ],
+      "total": 890,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "pout": {
+      "name": "嘟嘴",
+      "group": "情绪",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/pout.png",
+      "frames": [
+        "frames/pout/00.png",
+        "frames/pout/01.png",
+        "frames/pout/02.png",
+        "frames/pout/03.png",
+        "frames/pout/04.png",
+        "frames/pout/05.png",
+        "frames/pout/06.png",
+        "frames/pout/07.png",
+        "frames/pout/08.png",
+        "frames/pout/09.png"
+      ],
+      "ms": [
+        160,
+        100,
+        200,
+        140,
+        360,
+        180,
+        320,
+        180,
+        120,
+        200
+      ],
+      "total": 1960,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "stomp": {
+      "name": "生气跺脚",
+      "group": "情绪",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/stomp.png",
+      "frames": [
+        "frames/stomp/00.png",
+        "frames/stomp/01.png",
+        "frames/stomp/02.png",
+        "frames/stomp/03.png",
+        "frames/stomp/04.png",
+        "frames/stomp/05.png",
+        "frames/stomp/06.png",
+        "frames/stomp/07.png",
+        "frames/stomp/08.png",
+        "frames/stomp/09.png",
+        "frames/stomp/10.png",
+        "frames/stomp/11.png",
+        "frames/stomp/12.png",
+        "frames/stomp/13.png",
+        "frames/stomp/14.png"
+      ],
+      "ms": [
+        150,
+        140,
+        110,
+        110,
+        90,
+        160,
+        60,
+        70,
+        100,
+        100,
+        130,
+        420,
+        130,
+        90,
+        160
+      ],
+      "total": 2020,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null,
+      "impactFrame": 7
+    },
+    "shy": {
+      "name": "害羞",
+      "group": "情绪",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/shy.png",
+      "frames": [
+        "frames/shy/00.png",
+        "frames/shy/01.png",
+        "frames/shy/02.png",
+        "frames/shy/03.png",
+        "frames/shy/04.png",
+        "frames/shy/05.png",
+        "frames/shy/06.png",
+        "frames/shy/07.png",
+        "frames/shy/08.png",
+        "frames/shy/09.png",
+        "frames/shy/10.png",
+        "frames/shy/11.png",
+        "frames/shy/12.png"
+      ],
+      "ms": [
+        320,
+        80,
+        200,
+        160,
+        160,
+        80,
+        800,
+        80,
+        240,
+        280,
+        160,
+        160,
+        200
+      ],
+      "total": 2920,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "clap": {
+      "name": "开心鼓掌",
+      "group": "情绪",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/clap.png",
+      "frames": [
+        "frames/clap/00.png",
+        "frames/clap/01.png",
+        "frames/clap/02.png",
+        "frames/clap/03.png",
+        "frames/clap/04.png",
+        "frames/clap/05.png",
+        "frames/clap/06.png",
+        "frames/clap/07.png",
+        "frames/clap/08.png",
+        "frames/clap/09.png",
+        "frames/clap/10.png",
+        "frames/clap/11.png"
+      ],
+      "ms": [
+        240,
+        160,
+        240,
+        120,
+        120,
+        200,
+        120,
+        240,
+        160,
+        160,
+        280,
+        440
+      ],
+      "total": 2480,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "surprise": {
+      "name": "惊讶",
+      "group": "情绪",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/surprise.png",
+      "frames": [
+        "frames/surprise/00.png",
+        "frames/surprise/01.png",
+        "frames/surprise/02.png",
+        "frames/surprise/03.png",
+        "frames/surprise/04.png",
+        "frames/surprise/05.png",
+        "frames/surprise/06.png",
+        "frames/surprise/07.png",
+        "frames/surprise/08.png",
+        "frames/surprise/09.png",
+        "frames/surprise/10.png",
+        "frames/surprise/11.png",
+        "frames/surprise/12.png"
+      ],
+      "ms": [
+        240,
+        120,
+        80,
+        80,
+        80,
+        200,
+        320,
+        120,
+        240,
+        160,
+        160,
+        160,
+        440
+      ],
+      "total": 2400,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "proud": {
+      "name": "得意",
+      "group": "情绪",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/proud.png",
+      "frames": [
+        "frames/proud/00.png",
+        "frames/proud/01.png",
+        "frames/proud/02.png",
+        "frames/proud/03.png",
+        "frames/proud/04.png",
+        "frames/proud/05.png",
+        "frames/proud/06.png",
+        "frames/proud/07.png",
+        "frames/proud/08.png",
+        "frames/proud/09.png",
+        "frames/proud/10.png"
+      ],
+      "ms": [
+        240,
+        240,
+        160,
+        240,
+        120,
+        680,
+        280,
+        320,
+        160,
+        200,
+        440
+      ],
+      "total": 3080,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "heart": {
+      "name": "比心",
+      "group": "情绪",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/heart.png",
+      "frames": [
+        "frames/heart/00.png",
+        "frames/heart/01.png",
+        "frames/heart/02.png",
+        "frames/heart/03.png",
+        "frames/heart/04.png",
+        "frames/heart/05.png",
+        "frames/heart/06.png",
+        "frames/heart/07.png",
+        "frames/heart/08.png",
+        "frames/heart/09.png",
+        "frames/heart/10.png"
+      ],
+      "ms": [
+        240,
+        160,
+        240,
+        320,
+        200,
+        200,
+        240,
+        360,
+        160,
+        160,
+        440
+      ],
+      "total": 2720,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "cuddle": {
+      "name": "撒娇",
+      "group": "情绪",
+      "from": "stand",
+      "to": "stand",
+      "sheet": "sheets/cuddle.png",
+      "frames": [
+        "frames/cuddle/00.png",
+        "frames/cuddle/01.png",
+        "frames/cuddle/02.png",
+        "frames/cuddle/03.png",
+        "frames/cuddle/04.png",
+        "frames/cuddle/05.png",
+        "frames/cuddle/06.png",
+        "frames/cuddle/07.png",
+        "frames/cuddle/08.png",
+        "frames/cuddle/09.png",
+        "frames/cuddle/10.png",
+        "frames/cuddle/11.png",
+        "frames/cuddle/12.png"
+      ],
+      "ms": [
+        240,
+        160,
+        240,
+        120,
+        440,
+        120,
+        160,
+        120,
+        440,
+        120,
+        200,
+        120,
+        440
+      ],
+      "total": 2920,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "stand_left": {
+      "name": "正面 → 朝左",
+      "group": "过渡",
+      "from": "stand",
+      "to": "left",
+      "sheet": "sheets/stand_left.png",
+      "frames": [
+        "frames/stand_left/00.png",
+        "frames/stand_left/01.png",
+        "frames/stand_left/02.png",
+        "frames/stand_left/03.png",
+        "frames/stand_left/04.png",
+        "frames/stand_left/05.png"
+      ],
+      "ms": [
+        60,
+        120,
+        70,
+        70,
+        80,
+        50
+      ],
+      "total": 450,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "left_stand": {
+      "name": "朝左 → 正面",
+      "group": "过渡",
+      "from": "left",
+      "to": "stand",
+      "sheet": "sheets/left_stand.png",
+      "frames": [
+        "frames/left_stand/00.png",
+        "frames/left_stand/01.png",
+        "frames/left_stand/02.png",
+        "frames/left_stand/03.png",
+        "frames/left_stand/04.png"
+      ],
+      "ms": [
+        70,
+        90,
+        70,
+        90,
+        60
+      ],
+      "total": 380,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "stand_right": {
+      "name": "正面 → 朝右",
+      "group": "过渡",
+      "from": "stand",
+      "to": "right",
+      "sheet": "sheets/stand_right.png",
+      "frames": [
+        "frames/stand_right/00.png",
+        "frames/stand_right/01.png",
+        "frames/stand_right/02.png",
+        "frames/stand_right/03.png",
+        "frames/stand_right/04.png",
+        "frames/stand_right/05.png"
+      ],
+      "ms": [
+        60,
+        120,
+        70,
+        70,
+        80,
+        50
+      ],
+      "total": 450,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "right_stand": {
+      "name": "朝右 → 正面",
+      "group": "过渡",
+      "from": "right",
+      "to": "stand",
+      "sheet": "sheets/right_stand.png",
+      "frames": [
+        "frames/right_stand/00.png",
+        "frames/right_stand/01.png",
+        "frames/right_stand/02.png",
+        "frames/right_stand/03.png",
+        "frames/right_stand/04.png"
+      ],
+      "ms": [
+        70,
+        90,
+        70,
+        90,
+        60
+      ],
+      "total": 380,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "stand_hug": {
+      "name": "正面 → 抱膝坐",
+      "group": "过渡",
+      "from": "stand",
+      "to": "hug",
+      "sheet": "sheets/stand_hug.png",
+      "frames": [
+        "frames/stand_hug/00.png",
+        "frames/stand_hug/01.png",
+        "frames/stand_hug/02.png",
+        "frames/stand_hug/03.png",
+        "frames/stand_hug/04.png",
+        "frames/stand_hug/05.png",
+        "frames/stand_hug/06.png"
+      ],
+      "ms": [
+        60,
+        120,
+        100,
+        90,
+        130,
+        130,
+        80
+      ],
+      "total": 710,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "hug_stand": {
+      "name": "抱膝坐 → 正面",
+      "group": "过渡",
+      "from": "hug",
+      "to": "stand",
+      "sheet": "sheets/hug_stand.png",
+      "frames": [
+        "frames/hug_stand/00.png",
+        "frames/hug_stand/01.png",
+        "frames/hug_stand/02.png",
+        "frames/hug_stand/03.png",
+        "frames/hug_stand/04.png",
+        "frames/hug_stand/05.png",
+        "frames/hug_stand/06.png"
+      ],
+      "ms": [
+        80,
+        160,
+        140,
+        100,
+        100,
+        100,
+        60
+      ],
+      "total": 740,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "stand_ledge": {
+      "name": "正面 → 悬空坐",
+      "group": "过渡",
+      "from": "stand",
+      "to": "ledge",
+      "sheet": "sheets/stand_ledge.png",
+      "frames": [
+        "frames/stand_ledge/00.png",
+        "frames/stand_ledge/01.png",
+        "frames/stand_ledge/02.png",
+        "frames/stand_ledge/03.png",
+        "frames/stand_ledge/04.png",
+        "frames/stand_ledge/05.png",
+        "frames/stand_ledge/06.png"
+      ],
+      "ms": [
+        60,
+        120,
+        90,
+        90,
+        100,
+        120,
+        80
+      ],
+      "total": 660,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          148
+        ],
+        [
+          48,
+          139
+        ],
+        [
+          48,
+          130
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ]
+      ],
+      "loop": null
+    },
+    "ledge_stand": {
+      "name": "悬空坐 → 正面",
+      "group": "过渡",
+      "from": "ledge",
+      "to": "stand",
+      "sheet": "sheets/ledge_stand.png",
+      "frames": [
+        "frames/ledge_stand/00.png",
+        "frames/ledge_stand/01.png",
+        "frames/ledge_stand/02.png",
+        "frames/ledge_stand/03.png",
+        "frames/ledge_stand/04.png",
+        "frames/ledge_stand/05.png",
+        "frames/ledge_stand/06.png"
+      ],
+      "ms": [
+        80,
+        150,
+        90,
+        100,
+        80,
+        100,
+        60
+      ],
+      "total": 660,
+      "anchors": [
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          124
+        ],
+        [
+          48,
+          132
+        ],
+        [
+          48,
+          142
+        ],
+        [
+          48,
+          150
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "hug_sleep": {
+      "name": "抱膝坐 → 熟睡",
+      "group": "过渡",
+      "from": "hug",
+      "to": "sleep",
+      "sheet": "sheets/hug_sleep.png",
+      "frames": [
+        "frames/hug_sleep/00.png",
+        "frames/hug_sleep/01.png",
+        "frames/hug_sleep/02.png",
+        "frames/hug_sleep/03.png",
+        "frames/hug_sleep/04.png",
+        "frames/hug_sleep/05.png"
+      ],
+      "ms": [
+        80,
+        380,
+        280,
+        220,
+        360,
+        100
+      ],
+      "total": 1420,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    },
+    "sleep_hug": {
+      "name": "熟睡 → 抱膝坐",
+      "group": "过渡",
+      "from": "sleep",
+      "to": "hug",
+      "sheet": "sheets/sleep_hug.png",
+      "frames": [
+        "frames/sleep_hug/00.png",
+        "frames/sleep_hug/01.png",
+        "frames/sleep_hug/02.png",
+        "frames/sleep_hug/03.png",
+        "frames/sleep_hug/04.png",
+        "frames/sleep_hug/05.png"
+      ],
+      "ms": [
+        100,
+        380,
+        320,
+        150,
+        100,
+        80
+      ],
+      "total": 1130,
+      "anchors": [
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ],
+        [
+          48,
+          151
+        ]
+      ],
+      "loop": null
+    }
+  },
+  "scenes": {
+    "漫步往返": [
+      "stand_left",
+      "walk_left",
+      "walk_left",
+      "left_stand",
+      "stand_right",
+      "walk_right",
+      "walk_right",
+      "right_stand"
+    ],
+    "坐下入睡": [
+      "stand_hug",
+      "hug_idle",
+      "doze",
+      "hug_sleep",
+      "sleep",
+      "sleep_hug",
+      "hug_stand"
+    ],
+    "窗边晃腿": [
+      "stand_ledge",
+      "ledge_idle",
+      "sway",
+      "joy",
+      "ledge_stand"
+    ],
+    "拖起落地": [
+      "drag",
+      "fall",
+      "land"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+src/bin/
+src/obj/
+dist/
+.vs/
+*.user
+
+# Local studio archives and development notes
+/AnimationStudio/
+/work/
+/PROJECT_CONTEXT.md
+/AGENTS.md
+*.tmp
+*.bak
+.env
+.env.*

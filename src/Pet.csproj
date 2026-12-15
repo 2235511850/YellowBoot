@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<OutputType>WinExe</OutputType>
+<TargetFramework>net10.0-windows</TargetFramework>
+<UseWPF>true</UseWPF>
+<Version>1.1.0</Version>
+<UseWindowsForms>true</UseWindowsForms><ApplicationIcon>Pet.ico</ApplicationIcon><Product>小黄靴</Product><DebugType>none</DebugType></PropertyGroup>
+<ItemGroup>
+<EmbeddedResource Include="assets/manifest.json" LogicalName="manifest"/>
+<EmbeddedResource Include="assets/sheets/*.png" LogicalName="%(Filename)"/>
+</ItemGroup>
+</Project>
+
+
+
+
+
+
+
+
+
+
+
+
