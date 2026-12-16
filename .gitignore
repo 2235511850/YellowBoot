@@ -4,8 +4,31 @@ dist/
 .vs/
 *.user
 
-# Local studio archives and development notes
-/AnimationStudio/
+# Studio is private by default. Only reviewed source files are allowed.
+/AnimationStudio/**
+!/AnimationStudio/tools/
+!/AnimationStudio/experiments/
+!/AnimationStudio/experiments/front45-right-v02/
+!/AnimationStudio/experiments/m1_arm_v01/
+!/AnimationStudio/experiments/m1_arm_v02/
+!/AnimationStudio/tools/verify.cjs
+!/AnimationStudio/experiments/front45-right-v02/pixels.cjs
+!/AnimationStudio/experiments/m1_arm_v01/assets.cjs
+!/AnimationStudio/experiments/m1_arm_v01/browser_test.cjs
+!/AnimationStudio/experiments/m1_arm_v01/index.html
+!/AnimationStudio/experiments/m1_arm_v01/inspect_layers.py
+!/AnimationStudio/experiments/m1_arm_v01/preview.cjs
+!/AnimationStudio/experiments/m1_arm_v01/rig.js
+!/AnimationStudio/experiments/m1_arm_v01/test.cjs
+!/AnimationStudio/experiments/m1_arm_v01/ui.js
+!/AnimationStudio/experiments/m1_arm_v02/browser_test.cjs
+!/AnimationStudio/experiments/m1_arm_v02/index.html
+!/AnimationStudio/experiments/m1_arm_v02/load.cjs
+!/AnimationStudio/experiments/m1_arm_v02/preview.cjs
+!/AnimationStudio/experiments/m1_arm_v02/rig.js
+!/AnimationStudio/experiments/m1_arm_v02/test.cjs
+!/AnimationStudio/experiments/m1_arm_v02/ui.js
+# Local archives, landmarks.json, generated data.js and previews stay ignored.
 /work/
 /PROJECT_CONTEXT.md
 /AGENTS.md

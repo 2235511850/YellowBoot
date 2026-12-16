@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小黄靴 · 右臂运动对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ee;color:#302e32;font:15px/1.55 "Microsoft YaHei",sans-serif;--accent:#17665c;--line:#e4e1d8}
+main{max-width:1050px;margin:auto;padding:22px}header,.bar,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin-bottom:16px}small,output{font:600 12px/1.5 Consolas,monospace;letter-spacing:1px;color:var(--accent)}
+h1{font-size:25px;margin:2px 0}h2{font-size:15px;margin:0 0 12px}p{margin:6px 0;color:#6d6861;font-size:13px}
+button,select,.file{font:inherit;color:inherit;border:1px solid var(--line);background:#fffefa;padding:8px 13px;border-radius:9px;cursor:pointer}
+button:hover,.file:hover{border-color:var(--accent)}button.on,#play{color:white;background:var(--accent);border-color:var(--accent)}
+.layout{display:grid;grid-template-columns:1fr 328px;gap:16px}section,aside,details{border:1px solid var(--line);border-radius:18px;background:#fffefa;overflow:hidden}
+#stage{position:relative;display:grid;place-items:center;background-color:#fff3dc;background-image:radial-gradient(#b49b753c 1px,transparent 1px);background-size:20px 20px}
+#stage.dark{background-color:#302c39}canvas,img{image-rendering:pixelated}#view{cursor:crosshair;touch-action:none;display:block;max-width:100%;height:auto}
+#mini{position:absolute;left:12px;bottom:10px;text-align:center;color:#846c51;font-size:11px;pointer-events:none}
+#mini canvas{display:block} .dark #mini{color:#e6d8ce}
+footer{padding:12px 16px}input{accent-color:var(--accent)}#time{min-width:80px;flex:1}
+aside{padding:20px;display:flex;flex-direction:column;gap:15px}article+article{border-top:1px solid var(--line);padding-top:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.grid button{padding:8px 0;font-size:14px}
+label{display:flex;align-items:center;gap:6px;margin:9px 0}#coords{font:14px/1.9 Consolas,monospace;white-space:pre;color:#26544e;background:#eef5ef;padding:10px 12px;border-radius:10px}
+details{padding:16px;margin-top:15px}summary{cursor:pointer;font-weight:600}details img{display:block;max-width:none;margin:auto}.scroll{overflow:auto}
+@media(max-width:770px){main{padding:10px}.layout{grid-template-columns:1fr}#mini{display:none}}
+
+main{max-width:1220px}.layout{grid-template-columns:minmax(0,1fr) 326px}
+#stage{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:0}
+figure{margin:0;max-width:100%;text-align:center}figcaption{font-size:13px;color:var(--accent);font-weight:bold;padding:10px 4px 0}.dark figcaption{color:#aeebdd}
+#baseline{display:block;max-width:100%;height:auto}#mini{position:static;display:flex;align-items:center;gap:10px;color:inherit}
+#modes{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}#desc{min-height:22px;margin-bottom:12px}
+#angles{font-size:16px;color:var(--accent);font-weight:bold}#coords{font-size:12px;line-height:1.6}
+#slow{font-size:13px}aside{padding:16px;gap:10px}article+article{padding-top:10px}
+#legend{padding:4px 16px;color:#705c52}#legend b{color:#a05a29}#legend strong{color:#12685f}
+@media(max-width:940px){.layout{grid-template-columns:minmax(0,1fr)}}
+#slow{background:#fae8bd;border-color:#dcbd7b;font-weight:bold}#stage figure[hidden]{display:none} #ref{pointer-events:none} #desc{margin:4px 0 10px}
+</style>
+<main><header><div><small>YELLOWBOOT　/　M1　·　02</small><h1>右臂运动对照</h1><p>拖动青色腕点，或慢放自然展开段。左右两图使用相同目标。</p></div>
+<div class="bar"><select id="zoom" aria-label="画布倍率"><option value="1">原尺寸</option><option value="3">3 倍</option><option value="4" selected>4 倍</option><option value="6">6 倍</option></select><button id="bg">深色背景</button><button id="reset">恢复站姿</button></div></header>
+<div class="bar"><nav id="modes"></nav><button id="slow">▷ 慢放展开段</button></div><p id="desc"></p><div class="layout"><section><div id="stage"><figure id="ref"><figcaption id="refcap">V01 原始 IK</figcaption><canvas id="baseline"></canvas></figure><figure><figcaption id="caption"></figcaption><canvas id="view" aria-label="拖动手腕"></canvas></figure></div><p id="legend"><b>橙线 · 肘尖</b>　<strong>青线 · 手腕</strong>　虚线圈 · 输入目标　<span id="range"></span></p>
+<footer><button id="play">▶ 抬手循环</button><input type="range" min="0" max="5000" step="10" value="600" id="time" aria-label="时间轴"><output id="clock"></output></footer><footer><label><input type="checkbox" id="pair" checked>并排对照</label><label><input type="checkbox" id="trail" checked>运动轨迹</label></footer></section>
+<aside><article><h2>关键姿势</h2><div id="poses" class="grid"></div></article>
+<article><h2>手型</h2><div id="hands" class="grid"></div>
+<label><input type="checkbox" id="flip">切换肘弯方向</label></article>
+<article><h2>结构检查</h2><label><input type="checkbox" checked id="bones">显示骨架和腕点</label>
+<label><input type="checkbox" id="hide">隐藏右臂，查看补绘</label>
+<div id="angles"></div><div id="coords"></div><p id="status" aria-live="polite"></p></article>
+<article><div class="bar"><button id="save">保存姿势</button><label class="file">载入姿势<input hidden type="file" accept=".json" id="load"></label></div><div id="mini"><canvas width="96" height="160" id="native"></canvas>当前姿势 · 原尺寸</div></article></aside></div>
+<details><summary>展开关键帧与对照说明</summary>
+<p>每组从左到右为原始 IK、自然 FK、目标 IK、混合。大臂角以竖直向下为 0°，肘内角伸直为 180°。误差按原生像素计算。慢放在 0.40 至 0.80 秒之间往返，速度为原速的四分之一。</p>
+<div class="scroll"><img src="angles_1x.png" alt="原尺寸"></div><div class="scroll"><img src="angles_3x.png" alt="三倍，分别在 500、600、800 毫秒取样"></div></details></main>
+<script src="../m1_arm_v01/data.js"></script><script src="../m1_arm_v01/rig.js"></script><script src="rig.js"></script><script src="ui.js"></script></html>
