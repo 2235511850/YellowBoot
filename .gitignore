@@ -36,3 +36,11 @@ dist/
 *.bak
 .env
 .env.*
+
+# Public documentation is opt-in. Local notes are never staged by default.
+/docs/**
+!/docs/README.md
+!/docs/ROADMAP.md
+!/docs/handoffs/
+!/docs/handoffs/TEMPLATE.md
+!/docs/handoffs/2026-12-16-studio.md

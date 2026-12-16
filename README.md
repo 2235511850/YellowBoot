@@ -1,4 +1,7 @@
-# 小黄靴 V1.0
+# 小黄靴 V1.1
+
+[文档中心](docs/README.md) · [开发计划](docs/ROADMAP.md) · [交接记录](docs/handoffs/)
+
 项目根目录为 C:\project\YellowBoot。修改 src 下的源码和 assets 素材，保留 Pet.ico 和 Pet.csproj。dist 为发布产物，每次发布会更新对应文件。
 双击 打包.bat 选择操作，需要 .NET 10 SDK。发布前请退出对应版本的桌宠。
 1 普通版。运行 dist\app\Pet.exe，保留同目录文件。需要 .NET 10 桌面运行时。
